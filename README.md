@@ -74,7 +74,7 @@ actions/deploy-pages  →  GitHub Pages
 - **Commits:** if `public/api`, `public/icons` or `public/screenshots` changed, the workflow commits with `chore(sync): refresh catalogue from source [skip ci]` and pushes. `GITHUB_TOKEN` pushes do not re-trigger workflows, so the same run builds and deploys the updated catalogue.
 - **Manual trigger:** `gh workflow run sync-and-deploy.yml` (or the Actions tab) syncs and redeploys immediately.
 
-**Honest caveat about "instant":** the source has no push webhook we can subscribe to, so detection is polling. GitHub Actions scheduled workflows are best-effort: while the cron asks for every 5 minutes, GitHub may delay runs under load. New content therefore typically appears within a few minutes, not literally the same second. `npm run scrape:sync` (or `workflow_dispatch`) forces a sync at any moment. Running the full refresh locally is `npm run scrape` (`--refresh` ignores the cache).
+**Honest caveat about "instant":** the source has no push webhook we can subscribe to, so detection is polling. GitHub Actions scheduled workflows are best-effort: while the cron asks for every 5 minutes, GitHub may delay runs under load (especially at the top of the hour). Brand-new repositories can also take anywhere from several minutes to a few hours before GitHub activates their first scheduled run — if the first cron has not fired yet, run `gh workflow run sync-and-deploy.yml` once from this repo to trigger it immediately. Once active, new content typically appears within a few minutes, not literally the same second. `npm run scrape:sync` (or `workflow_dispatch`) forces a sync at any moment. Running the full refresh locally is `npm run scrape` (`--refresh` ignores the cache).
 
 ### Running the scraper locally
 
