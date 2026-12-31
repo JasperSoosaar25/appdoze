@@ -3,7 +3,7 @@
   "tagline": "The trusted application store",
   "description": "A catalogue of Windows, Mac and Android software with direct download links. No redirect pages, no countdowns, no link shorteners.",
   "source": "https://appdoze.net",
-  "generatedAt": "2026-12-31T17:14:19.583Z",
+  "generatedAt": "2026-12-31T18:06:53.227Z",
   "apiVersion": "v1",
   "lastPostModified": "2026-12-31T17:29:19",
   "totalPosts": 1770,
@@ -68,8 +68,8 @@
     "internet-download-manager",
     "movavi-video-editor-plus-2025",
     "4k-video-downloader-plus",
-    "adobe-acrobat-pro-dc-2026",
     "microsoft-office-365-proplus-online-installer",
+    "adobe-acrobat-pro-dc-2026",
     "dvdfab"
   ]
 }
