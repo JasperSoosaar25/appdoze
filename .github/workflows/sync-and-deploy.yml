@@ -1,0 +1,93 @@
+name: Sync source and deploy Pages
+
+on:
+  schedule:
+    # Probe appdoze.net every 5 minutes (GitHub's minimum cron interval).
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Incremental scrape
+        run: node scraper/scrape.mjs --incremental
+
+      - name: Commit refreshed catalogue if the source changed
+        id: sync
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH="${{ github.event.repository.default_branch }}"
+          git config user.name "appdoze-sync[bot]"
+          git config user.email "appdoze-sync@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add -A public/api public/icons public/screenshots
+          if git diff --cached --quiet; then
+            echo "No catalogue changes to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore(sync): refresh catalogue from source [skip ci]"
+            for attempt in 1 2 3; do
+              if git push origin "HEAD:$BRANCH"; then
+                break
+              fi
+              if [ "$attempt" = "3" ]; then
+                echo "Could not push refreshed data after 3 attempts." >&2
+                exit 1
+              fi
+              sleep 4
+              git pull --rebase origin "$BRANCH"
+            done
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build site
+        if: steps.sync.outputs.changed == 'true' || github.event_name != 'schedule'
+        run: npm run build
+        env:
+          VITE_BASE: /${{ github.event.repository.name }}/
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+
+      - name: Configure Pages
+        if: steps.sync.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: steps.sync.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: steps.sync.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/deploy-pages@v4

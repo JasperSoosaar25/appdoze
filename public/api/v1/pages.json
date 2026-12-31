@@ -1,0 +1,32 @@
+[
+  {
+    "id": 6543,
+    "slug": "copyright",
+    "name": "Copyright",
+    "modified": "2025-08-27",
+    "path": "/copyright/",
+    "excerpt": "Appdoze.net in compliance with 17 U.S.C. § 512 and the Digital Millennium Copyright Act (“DMCA”). It is our policy to respond to any infringement notices and take appropriate actions under…",
+    "contentHtml": "<p>Appdoze.net in compliance with 17 U.S.C. § 512 and the Digital Millennium Copyright Act (“DMCA”). It is our policy to respond to any infringement notices and take appropriate actions under the Digital Millennium Copyright Act (“DMCA”) and other applicable intellectual property laws.</p>\n\n<p><strong>We do not store any copyright protected content in our Blog. All the contents are stored only in third-party web sites.</strong> If your copyrighted material has been posted on Appdoze.com  and you want this material removed, then you must contact us and we will take appropriate action against your complaint . </p>\n\n<p>The following elements must be included in your copyright infringement claim:</p>\n\n<ul>\n<li>Provide evidence of the authorized person to act on behalf of the owner of an exclusive right that is allegedly infringed.</li>\n\n<li>Provide sufficient contact information so that we may contact you. You must also include a valid email address.</li>\n\n<li>A statement that the complaining party has a good faith belief that use of the material in the manner complained of is not authorized by the copyright owner, its agent, or the law.</li>\n\n<li>Must be signed by the authorized person to act on behalf of the owner of an exclusive right that is allegedly being infringed.</li>\n</ul>\n\n<p>Contact us here and state the name of post published on our site alongside with the link. Replace [at] with @.</p>\n\n<p>appdoze.com[at]gmail.com</p>",
+    "sourceUrl": "https://appdoze.net/copyright/"
+  },
+  {
+    "id": 2220,
+    "slug": "privacy-policy",
+    "name": "Privacy Policy",
+    "modified": "2024-03-23",
+    "path": "/privacy-policy/",
+    "excerpt": "When You Visit Our Website: We do not use any 3rd party tracking or analytics services, so your activity on this website stays with us (and your ISP). Your Privacy: We respect your privacy…",
+    "contentHtml": "<h3>When You Visit Our Website:</h3>\n\n<p>We do not use any 3rd party tracking or analytics services, so your activity on this website stays with us (and your ISP).</p>\n\n<h3>Your Privacy:</h3>\n\n<p>We respect your privacy and we are committed to protect it. We dont sell, share, and show your personal information. We never collect any information about you except those limited information that the browser made available when you visited our site, for example, the IP address (first 3 octets) while you are on the site, the browser type, and cookies.</p>\n\n<h3>Third Party Cookies:</h3>\n\n<p>We use cookies to store your choices and preferences.</p>\n\n<p><strong>Privacy Policy Changes:</strong></p>\n\n<p>We have all rights to change, alter or modify our privacy policy at any time without prior notice. We will immediately post changes on this page and let you get acquainted with them.</p>",
+    "sourceUrl": "https://appdoze.net/privacy-policy/"
+  },
+  {
+    "id": 2,
+    "slug": "sample-page",
+    "name": "Sample Page",
+    "modified": "2023-06-22",
+    "path": "/sample-page/",
+    "excerpt": "This is an example page. It’s different from a blog post because it will stay in one place and will show up in your site navigation (in most themes). Most people start with an About page…",
+    "contentHtml": "<p>This is an example page. It’s different from a blog post because it will stay in one place and will show up in your site navigation (in most themes). Most people start with an About page that introduces them to potential site visitors. It might say something like this:</p>\n\n<blockquote><p>Hi there! I’m a bike messenger by day, aspiring actor by night, and this is my website. I live in Los Angeles, have a great dog named Jack, and I like piña coladas. (And gettin’ caught in the rain.)</p></blockquote>\n\n<p>…or something like this:</p>\n\n<blockquote><p>The XYZ Doohickey Company was founded in 1971, and has been providing quality doohickeys to the public ever since. Located in Gotham City, XYZ employs over 2,000 people and does all kinds of awesome things for the Gotham community.</p></blockquote>\n\n<p>As a new WordPress user, you should go to <a href=\"https://appdoze.net/wp-admin/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">your dashboard</a> to delete this page and create new pages for your content. Have fun!</p>",
+    "sourceUrl": "https://appdoze.net/sample-page/"
+  }
+]

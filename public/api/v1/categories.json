@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "slug": "uncategorized",
+    "name": "Uncategorized",
+    "parent": 0,
+    "path": "/category/uncategorized/",
+    "description": "",
+    "count": 17
+  },
+  {
+    "id": 2,
+    "slug": "windows",
+    "name": "Windows",
+    "parent": 0,
+    "path": "/category/windows/",
+    "description": "",
+    "count": 1305
+  },
+  {
+    "id": 3,
+    "slug": "android",
+    "name": "Android",
+    "parent": 0,
+    "path": "/category/android/",
+    "description": "",
+    "count": 200
+  },
+  {
+    "id": 7,
+    "slug": "mac",
+    "name": "Mac",
+    "parent": 0,
+    "path": "/category/mac/",
+    "description": "",
+    "count": 246
+  },
+  {
+    "id": 536,
+    "slug": "unix",
+    "name": "Unix",
+    "parent": 0,
+    "path": "/category/unix/",
+    "description": "",
+    "count": 2
+  },
+  {
+    "id": 73,
+    "slug": "office-tools",
+    "name": "Office Tools",
+    "parent": 2,
+    "path": "/category/windows/office-tools/",
+    "description": "",
+    "count": 150
+  },
+  {
+    "id": 77,
+    "slug": "system-tools",
+    "name": "System Tools",
+    "parent": 2,
+    "path": "/category/windows/system-tools/",
+    "description": "",
+    "count": 274
+  },
+  {
+    "id": 78,
+    "slug": "graphics-and-design",
+    "name": "Graphics and Design",
+    "parent": 2,
+    "path": "/category/windows/graphics-and-design/",
+    "description": "",
+    "count": 345
+  },
+  {
+    "id": 79,
+    "slug": "multimedia",
+    "name": "Multimedia",
+    "parent": 2,
+    "path": "/category/windows/multimedia/",
+    "description": "",
+    "count": 180
+  },
+  {
+    "id": 82,
+    "slug": "mobile-device-tools",
+    "name": "Mobile Device Tools",
+    "parent": 2,
+    "path": "/category/windows/mobile-device-tools/",
+    "description": "",
+    "count": 22
+  },
+  {
+    "id": 83,
+    "slug": "distributive-os",
+    "name": "Distributive OS",
+    "parent": 2,
+    "path": "/category/windows/distributive-os/",
+    "description": "",
+    "count": 12
+  },
+  {
+    "id": 84,
+    "slug": "internet-tools",
+    "name": "Internet Tools",
+    "parent": 2,
+    "path": "/category/windows/internet-tools/",
+    "description": "",
+    "count": 55
+  },
+  {
+    "id": 85,
+    "slug": "anti-virus",
+    "name": "Anti-virus",
+    "parent": 2,
+    "path": "/category/windows/anti-virus/",
+    "description": "",
+    "count": 8
+  },
+  {
+    "id": 86,
+    "slug": "firewalls",
+    "name": "Firewalls",
+    "parent": 2,
+    "path": "/category/windows/firewalls/",
+    "description": "",
+    "count": 2
+  },
+  {
+    "id": 87,
+    "slug": "anti-spyware",
+    "name": "Anti-Spyware",
+    "parent": 2,
+    "path": "/category/windows/anti-spyware/",
+    "description": "",
+    "count": 8
+  }
+]
