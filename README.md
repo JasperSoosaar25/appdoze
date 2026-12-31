@@ -114,7 +114,7 @@ curl -s https://jaspersoosaar25.github.io/appdoze/api/v1/apps.json | jq '.[0]'
 curl -s https://jaspersoosaar25.github.io/appdoze/api/v1/apps/internet-download-manager.json | jq '{name, version, downloads}'
 ```
 
-Each summary and detail carries `modifiedAt` (ISO timestamp from the source) plus `slug`, `name`, `version`, `date`, `modified`, `excerpt`, `icon`, `categories`, `tags`, `rating`, `size`, `platform`, `path`, counts and, on details, `descriptionHtml`, `screenshots`, `downloads`, `notes`, `comments`, `requirements` and `installNotes`.
+Each summary and detail carries `modifiedAt` (ISO timestamp from the source). Summaries include `id`, `slug`, `name`, `version`, `date`, `modified`, `size`, `rating`, `votes`, `excerpt`, `icon`, `categories`, `tags`, `downloads`, `screenshots` and `comments` counts, `path` and `api`. Details add `shortDescription`, `descriptionHtml`, `whatsNewHtml`, `screenshots` (`src`, `full`, `alt`), `downloads` (`url`, `host`, `hostLabel`, `label`, `file`), `password`, `installNotesHtml`, `comments` (`id`, `author`, `authorUrl`, `date`, `html`, `isAdmin`), `sourceUrl` and `originalDownloadsUrl`.
 
 ## Project structure
 

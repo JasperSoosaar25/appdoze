@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-This license covers the site code, styles and scraper written for this
-redesign. It does not cover the React Bits components in
-src/components/reactbits (see THIRD_PARTY_NOTICES.md), the fonts in
-public/fonts (SIL Open Font License), or any catalogue metadata, icons,
-screenshots or download links compiled from appdoze.net, which remain the
-property of their respective owners.

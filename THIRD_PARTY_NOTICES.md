@@ -27,3 +27,13 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+## Fonts
+
+The self-hosted fonts in `public/fonts/` — Instrument Serif, Inter Tight and JetBrains Mono — are licensed under the SIL Open Font License 1.1 (<https://openfontlicense.org>).
+
+## Catalogue content
+
+Metadata, icons, screenshots, comments and mirror links in `public/api/`, `public/icons/` and `public/screenshots/` were compiled from publicly accessible pages of <https://appdoze.net> and remain the property of their respective owners. They are included in this independent redesign/archive and are not covered by the MIT license that applies to this repository's own code, styles and scraper.
