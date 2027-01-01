@@ -3,7 +3,7 @@
   "tagline": "The trusted application store",
   "description": "A catalogue of Windows, Mac and Android software with direct download links. No redirect pages, no countdowns, no link shorteners.",
   "source": "https://appdoze.net",
-  "generatedAt": "2026-12-31T23:08:24.145Z",
+  "generatedAt": "2027-01-01T03:45:40.276Z",
   "apiVersion": "v1",
   "lastPostModified": "2026-12-31T17:29:19",
   "totalPosts": 1770,
@@ -62,14 +62,14 @@
     "adobe-photoshop-2027",
     "davinci-resolve-studio",
     "microsoft-activation-scripts",
-    "easeus-partition-master-technician-winpe",
     "adobe-premiere-pro-2027",
+    "easeus-partition-master-technician-winpe",
     "fl-studio-2026-producer-edition",
-    "internet-download-manager",
     "4k-video-downloader-plus",
-    "microsoft-office-365-proplus-online-installer",
+    "internet-download-manager",
+    "hallmark-card-studio-deluxe",
     "adobe-acrobat-pro-dc-2026",
-    "movavi-video-editor-plus-2025",
-    "hallmark-card-studio-deluxe"
+    "microsoft-office-365-proplus-online-installer",
+    "greeting-card-factory-deluxe"
   ]
 }
