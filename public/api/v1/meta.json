@@ -3,27 +3,27 @@
   "tagline": "The trusted application store",
   "description": "A catalogue of Windows, Mac and Android software with direct download links. No redirect pages, no countdowns, no link shorteners.",
   "source": "https://appdoze.net",
-  "generatedAt": "2027-01-02T00:41:21.518Z",
+  "generatedAt": "2027-01-02T07:09:42.426Z",
   "apiVersion": "v1",
-  "lastPostModified": "2027-01-02T02:28:18",
-  "totalPosts": 1770,
+  "lastPostModified": "2027-01-02T09:21:04",
+  "totalPosts": 1771,
   "totalComments": 3079,
   "lastCommentId": 11601,
   "totalPages": 3,
   "pagesModified": "2025-08-27T22:17:10",
   "counts": {
-    "apps": 1770,
+    "apps": 1771,
     "categories": 15,
     "topCategories": 5,
     "tags": 858,
     "pages": 3,
     "screenshots": 2344,
     "comments": 3079,
-    "downloadLinks": 4995,
-    "appsWithDirectLinks": 1769,
+    "downloadLinks": 4998,
+    "appsWithDirectLinks": 1770,
     "appsWithoutLinks": 1,
     "appsWithScreenshots": 1694,
-    "appsWithIcons": 1770
+    "appsWithIcons": 1771
   },
   "platforms": [
     {
@@ -35,7 +35,7 @@
     {
       "slug": "windows",
       "name": "Windows",
-      "count": 1305,
+      "count": 1306,
       "path": "/category/windows/"
     },
     {
@@ -62,14 +62,14 @@
     "adobe-photoshop-2027",
     "davinci-resolve-studio",
     "internet-download-manager",
-    "fl-studio-2026-producer-edition",
     "microsoft-activation-scripts",
+    "fl-studio-2026-producer-edition",
     "adobe-premiere-pro-2027",
     "paragon-linux-file-systems-for-windows",
     "easeus-partition-master-technician-winpe",
     "microsoft-office-365-proplus-online-installer",
-    "4k-video-downloader-plus",
     "clip-studio-paint-ex",
+    "4k-video-downloader-plus",
     "adobe-acrobat-pro-dc-2026"
   ]
 }
